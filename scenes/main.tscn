@@ -1,3 +1,14 @@
 [gd_scene format=3 uid="uid://dv5rwl53koq1f"]
 
+[ext_resource type="PackedScene" uid="uid://c1tl072m2yse3" path="res://scenes/yokai/yokai.tscn" id="1_o5qli"]
+
 [node name="Main" type="Node" unique_id=1025536584]
+
+[node name="Yokai" parent="." unique_id=471562762 instance=ExtResource("1_o5qli")]
+position = Vector2(381, 78)
+
+[node name="Yokai2" parent="." unique_id=379001321 instance=ExtResource("1_o5qli")]
+position = Vector2(513, 78)
+
+[node name="Yokai3" parent="." unique_id=638663204 instance=ExtResource("1_o5qli")]
+position = Vector2(626, 78)

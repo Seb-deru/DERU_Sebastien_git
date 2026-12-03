@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://c1tl072m2yse3"]
+
+[ext_resource type="Texture2D" uid="uid://cuy04dsoil1q1" path="res://assets/animals/snake.png" id="1_jgdpi"]
+[ext_resource type="Script" uid="uid://dklc7ixbv2l0" path="res://scenes/yokai/yokai.gd" id="1_l0bss"]
+
+[node name="Yokai" type="Node2D" unique_id=471562762]
+script = ExtResource("1_l0bss")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=758085323]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_jgdpi")
