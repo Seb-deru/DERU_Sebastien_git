@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dr67alv0ajatt"]
+
+[ext_resource type="Script" uid="uid://428k7l84mliy" path="res://scenes/yokai/yokai_detection_zone.gd" id="1_vfdus"]
+
+[node name="YokaiDetectionZone" type="Area2D" unique_id=1820916608]
+script = ExtResource("1_vfdus")

@@ -1,0 +1,2 @@
+class_name YokaiDetectionZone
+extends Area2D
