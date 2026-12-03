@@ -1,3 +1,4 @@
+class_name Yokai
 extends Node2D
 
 @export var speed: float = 25.
