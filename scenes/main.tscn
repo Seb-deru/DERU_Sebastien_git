@@ -17,5 +17,5 @@ position = Vector2(549, 140)
 position = Vector2(777, 87)
 
 [node name="YokaiDetectionZone" parent="." unique_id=1820916608 instance=ExtResource("2_0wfyh")]
-position = Vector2(539, 658)
-scale = Vector2(3.6, 2)
+position = Vector2(531, 708)
+scale = Vector2(3.6, 0.20000005)
