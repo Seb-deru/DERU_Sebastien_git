@@ -4,13 +4,13 @@
 [ext_resource type="Script" uid="uid://dklc7ixbv2l0" path="res://scenes/yokai/yokai.gd" id="1_l0bss"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_l0bss"]
-radius = 71.11259
+radius = 594.138
 
 [node name="Yokai" type="Area2D" unique_id=1712881272]
 script = ExtResource("1_l0bss")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=758085323]
-scale = Vector2(0.1, 0.1)
+scale = Vector2(0.8, 0.8)
 texture = ExtResource("1_jgdpi")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1660296693]
