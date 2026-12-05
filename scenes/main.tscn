@@ -8,13 +8,13 @@
 script = ExtResource("1_sugp2")
 
 [node name="Yokai" parent="." unique_id=471562762 instance=ExtResource("1_o5qli")]
-position = Vector2(381, 78)
+position = Vector2(241, 78)
 
 [node name="Yokai2" parent="." unique_id=379001321 instance=ExtResource("1_o5qli")]
-position = Vector2(513, 144)
+position = Vector2(549, 140)
 
 [node name="Yokai3" parent="." unique_id=638663204 instance=ExtResource("1_o5qli")]
-position = Vector2(626, 25)
+position = Vector2(777, 87)
 
 [node name="YokaiDetectionZone" parent="." unique_id=1820916608 instance=ExtResource("2_0wfyh")]
 position = Vector2(539, 658)
