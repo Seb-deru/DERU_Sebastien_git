@@ -15,7 +15,7 @@ position = Vector2(549, 140)
 
 [node name="Yokai3" parent="." unique_id=638663204 instance=ExtResource("1_o5qli")]
 position = Vector2(777, 87)
-kana = "ka"
+romaji = "ka"
 
 [node name="YokaiDetectionZone" parent="." unique_id=1820916608 instance=ExtResource("2_0wfyh")]
 position = Vector2(531, 708)

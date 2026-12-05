@@ -1,6 +1,8 @@
 class_name Yokai
 extends Area2D
 
+@onready var kanaLabel: Label = %Kana
+
 @export var speed: float = 60.
 @export var margin: float = 60
 @export var kana: String = "あ"
@@ -12,6 +14,7 @@ var viewport: Rect2
 
 func _ready() -> void:
 	viewport = get_viewport_rect()
+	kanaLabel.text = kana
 
 func _process(delta: float) -> void:
 	global_position += DIRECTION * speed * delta
