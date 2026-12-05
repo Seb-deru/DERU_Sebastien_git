@@ -3,6 +3,7 @@ extends Area2D
 
 @export var speed: float = 60.
 @export var margin: float = 60
+@export var kana: String = "あ"
 
 const DIRECTION : Vector2 = Vector2.DOWN
 
