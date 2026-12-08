@@ -1,0 +1,2 @@
+class_name HiraganaYokai
+extends Yokai

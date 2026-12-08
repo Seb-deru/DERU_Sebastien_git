@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://becib0g5sx8jt"]
+
+[ext_resource type="PackedScene" uid="uid://c1tl072m2yse3" path="res://scenes/yokai/yokai.tscn" id="1_f5sed"]
+[ext_resource type="Script" uid="uid://um3dkuo8n6lh" path="res://scenes/yokai/hiragana_yokai.gd" id="2_5pb2d"]
+
+[node name="HiraganaYokai" unique_id=1712881272 instance=ExtResource("1_f5sed")]
+script = ExtResource("2_5pb2d")

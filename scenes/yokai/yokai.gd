@@ -7,15 +7,15 @@ signal defeated(score: int)
 
 @export var kana_resource: Kana:
 	set(value):
+		if value == null:
+			return
 		kana_resource = value
 		kana = value.kana
 		romaji = value.romaji
-		score = value.score
 
 @export var speed: float = 60.
 @export var margin: float = 60
 
-var score: int = 1
 var kana: String = "あ"
 var romaji: String = "a"
 
@@ -33,8 +33,11 @@ func _process(delta: float) -> void:
 	global_position.y = clampf(global_position.y, -1000, viewport.size.y - margin)
 
 func defeat() -> void:
-	defeated.emit(score)
+	defeated.emit(score())
 	queue_free()
 
 func stop() -> void:
 	queue_free()
+
+func score() -> int:
+	return 1

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cw7u41slq0xda"]
+
+[ext_resource type="PackedScene" uid="uid://c1tl072m2yse3" path="res://scenes/yokai/yokai.tscn" id="1_wiqwa"]
+[ext_resource type="Script" uid="uid://uracialhxvjp" path="res://scenes/yokai/kanji_yokai.gd" id="2_rr413"]
+[ext_resource type="Texture2D" uid="uid://bwt5belqlw3kh" path="res://assets/animals/narwhal.png" id="3_ysw6i"]
+
+[node name="KanjiYokai" unique_id=1712881272 instance=ExtResource("1_wiqwa")]
+script = ExtResource("2_rr413")
+
+[node name="Sprite2D" parent="." index="0" unique_id=758085323]
+position = Vector2(0, -12.999999)
+texture = ExtResource("3_ysw6i")
