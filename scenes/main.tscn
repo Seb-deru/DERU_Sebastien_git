@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://cb8mag13sm40i" path="res://scenes/main.gd" id="1_sugp2"]
 [ext_resource type="PackedScene" uid="uid://dr67alv0ajatt" path="res://scenes/yokai/yokai_detection_zone.tscn" id="2_0wfyh"]
 [ext_resource type="PackedScene" uid="uid://bi6he6hsymrim" path="res://scenes/yokai/yokai_spawner.tscn" id="4_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://c381ykxb14s73" path="res://scenes/HUD/hud.tscn" id="5_tbgi4"]
 
 [node name="Main" type="Node" unique_id=1025536584]
 script = ExtResource("1_sugp2")
@@ -24,3 +25,6 @@ scale = Vector2(3.6, 0.20000005)
 [node name="YokaiSpawner" parent="." unique_id=1756856818 instance=ExtResource("4_jyhfs")]
 yokai_scene = ExtResource("1_o5qli")
 spawn_lanes = Array[float]([250.0, 500.0, 750.0])
+
+[node name="HUD" parent="." unique_id=775086607 instance=ExtResource("5_tbgi4")]
+unique_name_in_owner = true
