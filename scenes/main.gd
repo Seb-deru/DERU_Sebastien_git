@@ -2,19 +2,26 @@ extends Node
 
 @onready var yokai_detection_zone: YokaiDetectionZone = $YokaiDetectionZone
 @onready var hud: HUD = %HUD
+@onready var yokai_spawner: YokaiSpawner = %YokaiSpawner
 
 @export var health: int = 10:
 	set(value):
 		health = value
-		hud.update_health(health)
+		update_HUD()
 		
 @export var damage_delay: float = 1
 
+var score: int = 0:
+	set(value):
+		score = value
+		update_HUD()
+		
 var elapsed_time: float = 0
 var input_buffer: String = ""
 
 func _ready() -> void:
-	hud.update_health(health)
+	update_HUD()
+	connect_signals()
 
 func _process(delta: float) -> void:
 	elapsed_time += delta
@@ -30,6 +37,13 @@ func _unhandled_input(event: InputEvent) -> void:
 			input_buffer += char(eventKey.unicode).to_lower()
 			check_buffer()
 
+func update_HUD() -> void:
+	hud.update_health(health)
+	hud.update_score(score)
+
+func connect_signals() -> void:
+	yokai_spawner.yokai_spawned.connect(on_yokai_spawned)
+
 func compute_damage() -> void:
 	if elapsed_time < damage_delay:
 		return
@@ -37,6 +51,9 @@ func compute_damage() -> void:
 	elapsed_time = 0
 	if should_take_damage():
 		take_damage()
+
+func on_yokai_spawned(yokai: Yokai) -> void:
+	yokai.defeated.connect(func (_score: int): score += _score)
 
 func should_take_damage() -> bool:
 	return not yokai_detection_zone.yokais.is_empty()

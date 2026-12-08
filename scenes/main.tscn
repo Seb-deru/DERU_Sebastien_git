@@ -9,20 +9,12 @@
 [node name="Main" type="Node" unique_id=1025536584]
 script = ExtResource("1_sugp2")
 
-[node name="Yokai" parent="." unique_id=471562762 instance=ExtResource("1_o5qli")]
-position = Vector2(241, 78)
-
-[node name="Yokai2" parent="." unique_id=379001321 instance=ExtResource("1_o5qli")]
-position = Vector2(549, 140)
-
-[node name="Yokai3" parent="." unique_id=638663204 instance=ExtResource("1_o5qli")]
-position = Vector2(777, 87)
-
 [node name="YokaiDetectionZone" parent="." unique_id=1820916608 instance=ExtResource("2_0wfyh")]
 position = Vector2(531, 708)
 scale = Vector2(3.6, 0.20000005)
 
 [node name="YokaiSpawner" parent="." unique_id=1756856818 instance=ExtResource("4_jyhfs")]
+unique_name_in_owner = true
 yokai_scene = ExtResource("1_o5qli")
 spawn_lanes = Array[float]([250.0, 500.0, 750.0])
 

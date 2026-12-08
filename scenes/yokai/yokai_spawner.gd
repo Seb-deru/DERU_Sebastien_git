@@ -1,6 +1,8 @@
 class_name YokaiSpawner
 extends Node
  
+signal yokai_spawned(yokai: Yokai)
+
 @onready var spawn_timer: Timer = %SpawnTimer
 
 @export var yokai_scene: PackedScene
@@ -15,3 +17,4 @@ func spawn_one() -> void:
 		var yokai: Yokai = yokai_scene.instantiate()
 		get_tree().current_scene.add_child(yokai)
 		yokai.global_position = Vector2(spawn_lanes.pick_random(), -120)
+		yokai_spawned.emit(yokai)
