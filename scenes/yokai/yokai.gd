@@ -10,11 +10,12 @@ signal defeated(score: int)
 		kana_resource = value
 		kana = value.kana
 		romaji = value.romaji
+		score = value.score
 
 @export var speed: float = 60.
 @export var margin: float = 60
-@export var score: int = 1
 
+var score: int = 1
 var kana: String = "あ"
 var romaji: String = "a"
 

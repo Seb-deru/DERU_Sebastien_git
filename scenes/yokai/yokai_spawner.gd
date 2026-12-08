@@ -26,5 +26,5 @@ func spawn_one() -> void:
 		var yokai: Yokai = yokai_scene.instantiate()
 		yokai.kana_resource = kanas.pick_random()
 		get_tree().current_scene.add_child(yokai)
-		yokai.global_position = Vector2(spawn_lanes.pick_random(), -120)
+		yokai.global_position = Vector2(spawn_lanes.pick_random(), -60)
 		yokai_spawned.emit(yokai)
