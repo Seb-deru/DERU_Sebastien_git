@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://c381ykxb14s73"]
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_llnt1"]
+color = Color(0.36444607, 0.3219626, 0.3164296, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5w3rc"]
+bg_color = Color(0.32657287, 0.54937255, 0.08723406, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[node name="HUD" type="Control" unique_id=775086607]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HPContainer" type="HBoxContainer" parent="." unique_id=1088666254]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -201.0
+offset_top = 13.0
+offset_right = -12.0
+offset_bottom = 41.0
+grow_horizontal = 0
+
+[node name="HPLabel" type="Label" parent="HPContainer" unique_id=1947659647]
+layout_mode = 2
+text = "Health: "
+
+[node name="HPBar" type="ProgressBar" parent="HPContainer" unique_id=2096066105]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_constants/outline_size = 2
+theme_override_styles/background = SubResource("StyleBoxLine_llnt1")
+theme_override_styles/fill = SubResource("StyleBoxFlat_5w3rc")
+max_value = 10.0
+step = 1.0
+value = 6.0
+show_percentage = false
+
+[node name="ScoreContainer" type="HBoxContainer" parent="." unique_id=1540135609]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 11.0
+offset_right = 120.0
+offset_bottom = 51.0
+
+[node name="CoreLabel" type="Label" parent="ScoreContainer" unique_id=1214550615]
+layout_mode = 2
+text = "Score: "
+
+[node name="ScoreCounter" type="Label" parent="ScoreContainer" unique_id=1170944861]
+unique_name_in_owner = true
+layout_mode = 2
+text = "7"
