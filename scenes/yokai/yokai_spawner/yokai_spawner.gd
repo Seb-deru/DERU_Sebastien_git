@@ -15,7 +15,6 @@ var kanas: Array[Kana] = []
 
 func _ready() -> void:
 	load_kanas()
-	
 	spawn_timer.timeout.connect(spawn_one)
 	
 func start() -> void:

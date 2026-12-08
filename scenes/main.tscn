@@ -21,7 +21,7 @@ hiragana_yokai_scene = ExtResource("4_tefeu")
 katakana_yokai_scene = ExtResource("5_o6xl0")
 kanji_yokai_scene = ExtResource("6_o6xl0")
 spawn_lanes = Array[float]([250.0, 500.0, 750.0])
-kana_folders = Array[String](["res://data/hiragana", "res://data/katakana"])
+kana_folders = Array[String](["res://data/hiragana", "res://data/katakana", "res://data/kanji"])
 
 [node name="HUD" parent="." unique_id=775086607 instance=ExtResource("5_tbgi4")]
 unique_name_in_owner = true
