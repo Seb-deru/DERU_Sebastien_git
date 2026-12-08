@@ -11,7 +11,7 @@ signal yokai_spawned(yokai: Yokai)
 var kanas: Array[Kana] = []
 
 func _ready() -> void:
-	kanas = [load("res://data/hiragana/hi_a.tres"), load("res://data/hiragana/hi_i.tres"), load("res://data/hiragana/hi_u.tres")]
+	load_kanas()
 	
 	spawn_timer.timeout.connect(spawn_one)
 	
@@ -28,3 +28,14 @@ func spawn_one() -> void:
 		get_tree().current_scene.add_child(yokai)
 		yokai.global_position = Vector2(spawn_lanes.pick_random(), -60)
 		yokai_spawned.emit(yokai)
+
+func load_kanas() -> void:
+	var dir: DirAccess = DirAccess.open("res://data/hiragana")
+	var filePaths : Array[String] = []
+	if dir:
+		var files: PackedStringArray = dir.get_files()
+		for file in files:
+			filePaths.append(dir.get_current_dir() + "/" + file)
+			
+	for filePath in filePaths:
+		kanas.append(load(filePath))
