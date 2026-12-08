@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bi6he6hsymrim"]
 
-[ext_resource type="Script" uid="uid://btgqgeucq3he2" path="res://scenes/yokai/yokai_spawner.gd" id="1_ckm16"]
+[ext_resource type="Script" uid="uid://btgqgeucq3he2" path="res://scenes/yokai/yokai_spawner/yokai_spawner.gd" id="1_ckm16"]
 
 [node name="YokaiSpawner" type="Node" unique_id=1756856818]
 script = ExtResource("1_ckm16")
