@@ -24,6 +24,7 @@ var input_buffer: String = ""
 
 func _ready() -> void:
 	update_HUD()
+	hud.update_buffer_content(input_buffer)
 	connect_signals()
 
 func _process(delta: float) -> void:
@@ -39,6 +40,8 @@ func _unhandled_input(event: InputEvent) -> void:
 		elif eventKey.unicode > 0:
 			input_buffer += char(eventKey.unicode).to_lower()
 			check_buffer()
+		
+		hud.update_buffer_content(input_buffer)
 
 func update_HUD() -> void:
 	hud.update_health(health)

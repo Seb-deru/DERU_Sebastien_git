@@ -7,6 +7,7 @@ signal game_started
 @onready var score_counter: Label = %ScoreCounter
 @onready var start_button: Button = %StartButton
 @onready var game_over_label: Label = %GameOverLabel
+@onready var buffer_content: Label = %BufferContent
 
 func _ready() -> void:
 	game_over_label.visible = false
@@ -16,6 +17,9 @@ func update_health(new_health: int):
 
 func update_score(new_score: int):
 	score_counter.text = str(new_score)
+
+func update_buffer_content(buffer: String):
+	buffer_content.text = buffer
 
 func display_game_over(score: int)-> void:
 	game_over_label.text = "Game over ! Your score was %d." % score
