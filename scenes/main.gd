@@ -9,6 +9,9 @@ extends Node
 		health = value
 		update_HUD()
 		
+		if health <= 0:
+			game_over()
+		
 @export var damage_delay: float = 1
 
 var score: int = 0:
@@ -42,6 +45,7 @@ func update_HUD() -> void:
 	hud.update_score(score)
 
 func connect_signals() -> void:
+	hud.game_started.connect(start_game)
 	yokai_spawner.yokai_spawned.connect(on_yokai_spawned)
 
 func compute_damage() -> void:
@@ -51,6 +55,11 @@ func compute_damage() -> void:
 	elapsed_time = 0
 	if should_take_damage():
 		take_damage()
+
+func start_game() -> void:
+	score = 0
+	health = 10
+	yokai_spawner.start()
 
 func on_yokai_spawned(yokai: Yokai) -> void:
 	yokai.defeated.connect(func (_score: int): score += _score)
@@ -83,3 +92,10 @@ func get_yokais() -> Array[Yokai]:
 			yokais.append(child)
 			
 	return yokais
+
+func game_over() -> void:
+	hud.display_game_over(score)
+	yokai_spawner.stop()
+	
+	for yokai in get_yokais():
+		yokai.stop()

@@ -27,3 +27,6 @@ func _process(delta: float) -> void:
 func defeat() -> void:
 	defeated.emit(score)
 	queue_free()
+
+func stop() -> void:
+	queue_free()
