@@ -5,11 +5,18 @@ signal defeated(score: int)
 
 @onready var kanaLabel: Label = %Kana
 
+@export var kana_resource: Kana:
+	set(value):
+		kana_resource = value
+		kana = value.kana
+		romaji = value.romaji
+
 @export var speed: float = 60.
 @export var margin: float = 60
-@export var kana: String = "あ"
-@export var romaji: String = "a"
 @export var score: int = 1
+
+var kana: String = "あ"
+var romaji: String = "a"
 
 const DIRECTION : Vector2 = Vector2.DOWN
 

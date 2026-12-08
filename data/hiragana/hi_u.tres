@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Kana" format=3 uid="uid://cpwnr6157c1kt"]
+
+[ext_resource type="Script" uid="uid://blnqonv0b0y0g" path="res://resources/Kana.gd" id="1_hsl47"]
+
+[resource]
+script = ExtResource("1_hsl47")
+kana = "う"
+romaji = "u"
+metadata/_custom_type_script = "uid://blnqonv0b0y0g"
