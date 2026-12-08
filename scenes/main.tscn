@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://dub6ilkctemyq" path="res://scenes/yokai/katakana_yokai.tscn" id="5_o6xl0"]
 [ext_resource type="PackedScene" uid="uid://c381ykxb14s73" path="res://scenes/HUD/hud.tscn" id="5_tbgi4"]
 [ext_resource type="PackedScene" uid="uid://cw7u41slq0xda" path="res://scenes/yokai/kanji_yokai.tscn" id="6_o6xl0"]
+[ext_resource type="AudioStream" uid="uid://crm2wtbhv1e4f" path="res://assets/sounds/kyoto_river_lofi.mp3" id="8_tipki"]
 
 [node name="Main" type="Node" unique_id=1025536584]
 script = ExtResource("1_sugp2")
@@ -25,3 +26,8 @@ kana_folders = Array[String](["res://data/hiragana", "res://data/katakana", "res
 
 [node name="HUD" parent="." unique_id=775086607 instance=ExtResource("5_tbgi4")]
 unique_name_in_owner = true
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=298469281]
+stream = ExtResource("8_tipki")
+autoplay = true
+parameters/looping = false
