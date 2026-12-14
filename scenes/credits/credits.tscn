@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://b1rrtrfsk63gt"]
+
+[ext_resource type="Script" uid="uid://br2va446xhxbu" path="res://scenes/credits/credits.gd" id="1_dr3ri"]
+[ext_resource type="AudioStream" uid="uid://bhwxpqervdlus" path="res://assets/sounds/hitslab-japan-japanese-music-502006.mp3" id="2_8n0nl"]
+
+[node name="Credits" type="Control" unique_id=1461239279]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_dr3ri")
+
+[node name="BackButton" type="Button" parent="." unique_id=242347717]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 22.0
+offset_top = -58.0
+offset_right = 116.0
+offset_bottom = -27.0
+grow_vertical = 0
+text = "Back home"
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=673498485]
+stream = ExtResource("2_8n0nl")
+autoplay = true
+parameters/looping = false
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1202202641]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -286.0
+offset_top = -237.0
+offset_right = 286.0
+offset_bottom = 237.0
+grow_horizontal = 2
+grow_vertical = 2
+bbcode_enabled = true
+text = "[b]Textures[/b]
+https://kenney.nl/
+
+
+[b]Musique[/b]
+[i]FASSounds[/i] - [color=#E87F78]Kyoto River - Lofi Japan Food Background Music[/color]
+[i]HitsLab[/i] - [color=#E87F78]Japan Japanese Music[/color]"
+
+[connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]

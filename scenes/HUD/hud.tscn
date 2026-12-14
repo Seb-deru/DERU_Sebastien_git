@@ -74,6 +74,11 @@ unique_name_in_owner = true
 layout_mode = 2
 text = "Start"
 
+[node name="CreditButton" type="Button" parent="HBoxContainer" unique_id=581425472]
+layout_mode = 2
+text = "Credits
+"
+
 [node name="ExitButton" type="Button" parent="HBoxContainer" unique_id=768518060]
 layout_mode = 2
 text = "Exit
@@ -116,4 +121,5 @@ layout_mode = 2
 text = "7"
 
 [connection signal="pressed" from="HBoxContainer/StartButton" to="." method="_on_start_button_pressed"]
+[connection signal="pressed" from="HBoxContainer/CreditButton" to="." method="_on_credit_button_pressed"]
 [connection signal="pressed" from="HBoxContainer/ExitButton" to="." method="_on_exit_button_pressed"]
