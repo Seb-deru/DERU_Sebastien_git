@@ -74,12 +74,21 @@ unique_name_in_owner = true
 layout_mode = 2
 text = "Start"
 
+[node name="ExitButton" type="Button" parent="HBoxContainer" unique_id=768518060]
+layout_mode = 2
+text = "Exit
+"
+
 [node name="HBoxContainer2" type="HBoxContainer" parent="." unique_id=876220357]
-layout_mode = 0
-offset_left = 8.0
-offset_top = 689.0
-offset_right = 239.0
-offset_bottom = 712.0
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 15.0
+offset_top = -42.0
+offset_right = 246.0
+offset_bottom = -19.0
+grow_vertical = 0
 
 [node name="BufferLabel" type="Label" parent="HBoxContainer2" unique_id=1786100657]
 layout_mode = 2
@@ -107,3 +116,4 @@ layout_mode = 2
 text = "7"
 
 [connection signal="pressed" from="HBoxContainer/StartButton" to="." method="_on_start_button_pressed"]
+[connection signal="pressed" from="HBoxContainer/ExitButton" to="." method="_on_exit_button_pressed"]

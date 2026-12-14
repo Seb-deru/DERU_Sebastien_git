@@ -30,3 +30,7 @@ func _on_start_button_pressed() -> void:
 	game_started.emit()
 	start_button.visible = false
 	game_over_label.visible = false
+
+
+func _on_exit_button_pressed() -> void:
+	get_tree().quit()
