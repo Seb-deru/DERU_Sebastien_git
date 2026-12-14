@@ -2,7 +2,6 @@
 
 [ext_resource type="PackedScene" uid="uid://c1tl072m2yse3" path="res://scenes/yokai/yokai.tscn" id="1_0cokx"]
 [ext_resource type="Script" uid="uid://muxaccyk40p0" path="res://scenes/yokai/katakana_yokai.gd" id="2_qxq4v"]
-[ext_resource type="Texture2D" uid="uid://dg165ju6287e4" path="res://assets/yokais/yokais.png" id="3_hxnh5"]
 
 [node name="KatakanaYokai" unique_id=1712881272 instance=ExtResource("1_0cokx")]
 script = ExtResource("2_qxq4v")
@@ -10,6 +9,10 @@ script = ExtResource("2_qxq4v")
 [node name="Sprite2D" parent="." index="0" unique_id=758085323]
 position = Vector2(6, 0.99999994)
 scale = Vector2(0.30635834, 0.31466663)
-texture = ExtResource("3_hxnh5")
-region_enabled = true
 region_rect = Rect2(445.9768, 794.36285, 346.7118, 375.95258)
+
+[node name="ColorRect" parent="." index="2" unique_id=389441270]
+offset_left = -30.0
+offset_top = 18.0
+offset_right = 18.0
+offset_bottom = 42.0
