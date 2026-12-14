@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://br2va446xhxbu" path="res://scenes/credits/credits.gd" id="1_dr3ri"]
 [ext_resource type="AudioStream" uid="uid://bhwxpqervdlus" path="res://assets/sounds/hitslab-japan-japanese-music-502006.mp3" id="2_8n0nl"]
+[ext_resource type="Texture2D" uid="uid://csqkm6ergs0ot" path="res://assets/credits_background.jpg" id="3_c8xcy"]
 
 [node name="Credits" type="Control" unique_id=1461239279]
 layout_mode = 3
@@ -45,10 +46,18 @@ grow_vertical = 2
 bbcode_enabled = true
 text = "[b]Textures[/b]
 pngtree.com
+https://pixabay.com/fr/vectors/kimono-en-tissu-mod%C3%A8le-contexte-6080927/
+https://pixabay.com/fr/illustrations/fleurs-washi-fond-floral-contexte-7831465/
 
 
 [b]Musique[/b]
 [i]FASSounds[/i] - [color=#E87F78]Kyoto River - Lofi Japan Food Background Music[/color]
 [i]HitsLab[/i] - [color=#E87F78]Japan Japanese Music[/color]"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=344770372]
+modulate = Color(1, 1, 1, 0.19607843)
+scale = Vector2(0.3011111, 0.19833334)
+texture = ExtResource("3_c8xcy")
+centered = false
 
 [connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]
