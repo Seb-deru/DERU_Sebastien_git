@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b16xbpojsfjha"
-path="res://.godot/imported/whale.png-e56be0f3a394c69fd97b23e84934739e.ctex"
+uid="uid://dg165ju6287e4"
+path="res://.godot/imported/yokais.png-a98454630c8e83bb81f65d752ef576f9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/animals/whale.png"
-dest_files=["res://.godot/imported/whale.png-e56be0f3a394c69fd97b23e84934739e.ctex"]
+source_file="res://assets/yokais/yokais.png"
+dest_files=["res://.godot/imported/yokais.png-a98454630c8e83bb81f65d752ef576f9.ctex"]
 
 [params]
 
