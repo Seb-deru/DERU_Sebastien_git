@@ -35,8 +35,8 @@ func _process(delta: float) -> void:
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventKey and event.is_pressed() and not event.is_echo():
 		var eventKey = event as InputEventKey
-		if eventKey.keycode == KEY_BACKSPACE:
-			input_buffer.left(-1)
+		if eventKey.is_action_pressed("Remove_Character"):
+			input_buffer = input_buffer.left(-1)
 		elif eventKey.unicode > 0:
 			input_buffer += char(eventKey.unicode).to_lower()
 			check_buffer()
