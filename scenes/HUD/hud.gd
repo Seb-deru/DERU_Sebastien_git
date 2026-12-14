@@ -5,9 +5,9 @@ signal game_started
 
 @onready var hp_bar: ProgressBar = %HPBar
 @onready var score_counter: Label = %ScoreCounter
-@onready var start_button: Button = %StartButton
 @onready var game_over_label: Label = %GameOverLabel
 @onready var buffer_content: Label = %BufferContent
+@onready var main_content: VBoxContainer = $MainContent
 
 func _ready() -> void:
 	game_over_label.visible = false
@@ -24,11 +24,11 @@ func update_buffer_content(buffer: String):
 func display_game_over(score: int)-> void:
 	game_over_label.text = "Game over ! Your score was %d." % score
 	game_over_label.visible = true
-	start_button.visible = true
+	main_content.visible = true
 
 func _on_start_button_pressed() -> void:
 	game_started.emit()
-	start_button.visible = false
+	main_content.visible = false
 	game_over_label.visible = false
 
 
