@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="KanaDefender"
+config/name="DERU_Sebastien_project"
 run/main_scene="uid://dv5rwl53koq1f"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
